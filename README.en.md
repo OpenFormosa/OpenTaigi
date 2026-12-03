@@ -120,3 +120,5 @@ Ministry of Education course materials (sentences, romanization, audio) are not 
 ## Acknowledgements
 
 Course materials come from the Ministry of Education course and the [Taiwanese-Corpus/Lan-Lai-Oh-Taigi](https://github.com/Taiwanese-Corpus/Lan-Lai-Oh-Taigi) collection. Compute and research support come from Taipei-1, NTU Speech Lab, and NTU SPML Lab. Thanks to everyone who opened an issue, sent a pull request, or joined the discussion.
+
+The full list of people and institutions we thank is on the [OpenFormosa website](https://openformosa.com/community/#thanks).
